@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="audiokeys.min.js"></script>
+    <script src="https://unpkg.com/tone"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="top">
+        <div id="title">
+             <h1>Tuffe Tesla Piano</h1>
+        </div>
+    </div>
+
+    <div id="keyboard">
+        <div id="controls">
+
+            <div class="knobWrapper" id="n0">
+                <div class="knobDescription" id="n0">reverb</div>
+                <div class="knobCircle" id="n0">
+                    <button class="knobButton" id="n0"></button>
+                </div>
+                <div class="knobPercent" id="n0">0%</div>
+            </div>
+            <div class="knobWrapper" id="n1">
+                <div class="knobDescription" id="n0">falloff</div>
+                <div class="knobCircle" id="n1">
+                    <button class="knobButton" id="n1"></button>
+                </div>
+                <div class="knobPercent" id="n1">0%</div>
+            </div>
+            
+        </div>
+
+        <div id="keys">
+            <div id="whiteKeys">
+                <div class="whiteKey"><p>a</p></div>
+                <div class="whiteKey"><p>s</p></div>
+                <div class="whiteKey"><p>d</p></div>
+                <div class="whiteKey"><p>f</p></div>
+                <div class="whiteKey"><p>g</p></div>
+                <div class="whiteKey"><p>h</p></div>
+                <div class="whiteKey"><p>j</p></div>
+                <div class="whiteKey"><p>k</p></div>
+                <div class="whiteKey"><p>l</p></div>
+                <div class="whiteKey"><p>;</p></div>
+                <div class="whiteKey"><p>'</p></div>
+                <div class="whiteKey"><p></p></div>
+                <div class="whiteKey"><p></p></div>
+                <div class="whiteKey"><p></p></div>
+            </div>
+            <div id="blackKeys">
+                <div class="blackKey"><p>w</p></div>
+                <div class="blackKey"><p>e</p></div>
+                <div class="emptyKey"></div>
+                <div class="blackKey"><p>t</p></div>
+                <div class="blackKey"><p>y</p></div>
+                <div class="blackKey"><p>u</p></div>
+                <div class="emptyKey"></div>
+                <div class="blackKey"><p>o</p></div>
+                <div class="blackKey"><p>p</p></div>
+                <div class="emptyKey"></div>
+                <div class="blackKey"><p></p></div>
+                <div class="blackKey"><p></p></div>
+                <div class="blackKey"><p></p></div>
+                <div class="emptyKey"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="knobScript.js"></script>
+</body>
+</html>

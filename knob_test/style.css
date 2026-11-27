@@ -1,0 +1,39 @@
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: #2a2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wrapper {
+    width: 300px;
+    height: 300px;
+    position: relative;
+}
+.outer-circle {
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    background: #666;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button {
+    width: 35px;
+    height: 35px;
+    background: #3d3d3d;
+    border: 0px solid #2a2a2a;
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    transform-origin: center 37.5px;
+}
+.percent {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 120px;
+}
