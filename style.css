@@ -148,7 +148,7 @@ h1 {
     width: 75px;
     height: 75px;
     position: relative;
-    padding: 15px;
+    margin: 25px;
 }
 
 .knobCircle {
@@ -171,21 +171,21 @@ h1 {
     border: 0px;
     border-radius: 50%;
     position: absolute;
-    top: 52.5px;
+    top: 0px;
     transform-origin: center 42.5px;
 }
 
 .knobPercent {
     color: #E9ECEF;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: bold;
     text-align: center;
-    margin-top: 10px;
 }
 
 .knobDescription {
+    margin-top: 1.25rem;
     color: #E9ECEF;
-    font-size: 1.5rem;
+    font-size: 1rem;
     font-weight: bold;
     text-align: center;
 }

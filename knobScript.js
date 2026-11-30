@@ -1,4 +1,4 @@
-const knobsAmount = 2
+console.log(knobsAmount)
 
 const buttons = []
 const circles = []
@@ -32,6 +32,7 @@ const setAngle = (unNormalizedAngle) => {
 
     buttons[targetID].style.transform = `rotateZ(${angle}deg)`
     percents[targetID].innerText = `${anglePercent}%`
+    effects[targetID].value = 
 }
 
 const handler = (event) => {
