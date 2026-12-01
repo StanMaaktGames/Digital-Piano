@@ -1,4 +1,4 @@
-const knobsAmount = 3;
+const knobsAmount = 5;
 
 const buttons = []
 const circles = []
@@ -36,31 +36,59 @@ const effects = [
         "max": 25
     },
     {
+        "name": "tremoloDepth",
+        "value": 0,
+        "min": 0,
+        "max": 1
+    },
+    {
         "name": "tremoloFrequency",
-        "value": 1,
+        "value": 0.1,
         "min": 0.1,
         "max": 5
     },
     {
-        "name": "tremoloDepth",
+        "name": "reverb",
         "value": 0,
         "min": 0,
+        "max": 10
+    },
+    {
+        "name": "pitchShift",
+        "value": 0,
+        "min": -1,
         "max": 1
     }
 ]
 
 const disconnectEffects = () => {
     polySynth.disconnect(tremolo)
-    tremolo.disconnect(volume)
+    try {
+        tremolo.disconnect(reverb)
+        reverb.disconnect(pitchShift)
+    }
+    catch {
+        tremolo.disconnect(pitchShift)
+    }
+    pitchShift.disconnect(volume)
 }
 const connectEffects = () => {
     polySynth.connect(tremolo)
-    tremolo.connect(volume)
+    if (effects[3].value == 0) {
+        tremolo.connect(pitchShift)
+    }
+    else {
+        tremolo.connect(reverb)
+        reverb.connect(pitchShift)
+    }
+    pitchShift.connect(volume)
     volume.toDestination()
 }
 
 let volume = new Tone.Volume(effects[0].value)
-let tremolo = new Tone.Tremolo(effects[1].value, effects[2].value).start()
+let tremolo = new Tone.Tremolo(effects[2].value, effects[1].value).start()
+let reverb = new Tone.Reverb(effects[3].value + 0.001)
+let pitchShift = new Tone.PitchShift(effects[4].value)
 connectEffects()
 
 
@@ -87,7 +115,11 @@ const updateEffect = () => {
             volume = new Tone.Volume(effects[0].value)
         case "tremoloFrequency":
         case "tremoloDepth":
-            tremolo = new Tone.Tremolo(effects[1].value, effects[2].value).start()
+            tremolo = new Tone.Tremolo(effects[2].value, effects[1].value).start()
+        case "reverb":
+            reverb = new Tone.Reverb(effects[3].value + 0.001)
+        case "pitchShift":
+            pitchShift = new Tone.PitchShift(effects[4].value)
     }
 
     connectEffects()
