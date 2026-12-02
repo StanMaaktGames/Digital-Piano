@@ -1,3 +1,9 @@
+if ((screen.width / screen.height) - (16 / 9) != 0) {
+    // wrong screen ratio
+    console.log("nee")
+    document.getElementById("warningPopupBackground").style.display = "block"
+}
+
 const knobsAmount = 5;
 
 const buttons = []
