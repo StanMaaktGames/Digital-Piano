@@ -19,76 +19,104 @@
 
     <div id="keyboard">
         <div id="controls">
+            <div class="speaker"></div>
 
-            <div class="knobWrapper" id="n0">
-                <div class="knobCircle" id="n0">
-                    <button class="knobButton" id="n0"></button>
+            <div class="knobWrapper">
+                <div class="knobCircle">
+                    <button class="knobButton"></button>
                 </div>
-                <div class="knobDescription" id="n0">volume</div>
-                <div class="knobPercent" id="n0">0%</div>
+                <div class="knobDescription">volume</div>
+                <div class="knobPercent">0%</div>
             </div>
-            <div class="knobWrapper" id="n1">
-                <div class="knobCircle" id="n1">
-                    <button class="knobButton" id="n1"></button>
+            <div class="knobWrapper">
+                <div class="knobCircle">
+                    <button class="knobButton"></button>
                 </div>
-                <div class="knobDescription" id="n1">tremolo<br>depth</div>
-                <div class="knobPercent" id="n1">0%</div>
+                <div class="knobDescription">tremolo<br>depth</div>
+                <div class="knobPercent">0%</div>
             </div>
-            <div class="knobWrapper" id="n2">
-                <div class="knobCircle" id="n2">
-                    <button class="knobButton" id="n2"></button>
+            <div class="knobWrapper">
+                <div class="knobCircle">
+                    <button class="knobButton"></button>
                 </div>
-                <div class="knobDescription" id="n2">tremolo<br>frequency</div>
-                <div class="knobPercent" id="n2">0%</div>
+                <div class="knobDescription">tremolo<br>frequency</div>
+                <div class="knobPercent">0%</div>
             </div>
-            <div class="knobWrapper" id="n3">
-                <div class="knobCircle" id="n3">
-                    <button class="knobButton" id="n3"></button>
+            <div class="knobWrapper">
+                <div class="knobCircle">
+                    <button class="knobButton"></button>
                 </div>
-                <div class="knobDescription" id="n3">reverb</div>
-                <div class="knobPercent" id="n3">0%</div>
+                <div class="knobDescription">reverb</div>
+                <div class="knobPercent">0%</div>
             </div>
-            <div class="knobWrapper" id="n4">
-                <div class="knobCircle" id="n4">
-                    <button class="knobButton" id="n4"></button>
+            <div class="knobWrapper">
+                <div class="knobCircle">
+                    <button class="knobButton"></button>
                 </div>
-                <div class="knobDescription" id="n4">pitch shift</div>
-                <div class="knobPercent" id="n4">0%</div>
+                <div class="knobDescription">pitch shift</div>
+                <div class="knobPercent">0%</div>
             </div>
             
+            <div class="switchColumn">
+                <div class="switchWrapper">
+                    <div class="switch"></div>
+                    <div class="switchDescription">autoWah</div>
+                </div>
+                <div class="octaveSwitchesWrapper">
+                    <div class="octaveSwitches">
+                        <div class="octaveSwitch" id="down">-</div>
+                        <div class="octaveSwitch" id="up">+</div>
+                    </div>
+                    <div class="switchDescription">octave</div>
+                </div>
+            </div>
+            <div class="switchColumn">
+                <div class="switchWrapper">
+                    <div class="switch"></div>
+                    <div class="switchDescription">record</div>
+                </div>
+                <div class="switchWrapper">
+                    <div class="switch"></div>
+                    <div class="switchDescription">play</div>
+                </div>
+            </div>
+
+            <div class="speaker"></div>
         </div>
+
+
 
         <div id="keys">
             <div id="whiteKeys">
-                <div class="whiteKey"><p>a</p></div>
-                <div class="whiteKey"><p>s</p></div>
-                <div class="whiteKey"><p>d</p></div>
-                <div class="whiteKey"><p>f</p></div>
-                <div class="whiteKey"><p>g</p></div>
-                <div class="whiteKey"><p>h</p></div>
-                <div class="whiteKey"><p>j</p></div>
-                <div class="whiteKey"><p>k</p></div>
-                <div class="whiteKey"><p>l</p></div>
-                <div class="whiteKey"><p>;</p></div>
-                <div class="whiteKey"><p>'</p></div>
-                <div class="whiteKey"><p></p></div>
-                <div class="whiteKey"><p></p></div>
-                <div class="whiteKey"><p></p></div>
+                <div class="whiteKey" id="4c"><p>a</p></div>
+                <div class="whiteKey" id="4d"><p>s</p></div>
+                <div class="whiteKey" id="4e"><p>d</p></div>
+                <div class="whiteKey" id="4f"><p>f</p></div>
+                <div class="whiteKey" id="4g"><p>g</p></div>
+                <div class="whiteKey" id="4a"><p>h</p></div>
+                <div class="whiteKey" id="4b"><p>j</p></div>
+                <div class="whiteKey" id="5c"><p>k</p></div>
+                <div class="whiteKey" id="5d"><p>l</p></div>
+                <div class="whiteKey" id="5e"><p>;</p></div>
+                <div class="whiteKey" id="5f"><p>'</p></div>
+                <div class="whiteKey" id="5g"><p></p></div>
+                <div class="whiteKey" id="5a"><p></p></div>
+                <div class="whiteKey" id="5b"><p></p></div>
             </div>
             <div id="blackKeys">
-                <div class="blackKey"><p>w</p></div>
-                <div class="blackKey"><p>e</p></div>
+                <div class="blackKey" id="4c#"><p>w</p></div>
+                <div class="blackKey" id="4d#"><p>e</p></div>
                 <div class="emptyKey"></div>
-                <div class="blackKey"><p>t</p></div>
-                <div class="blackKey"><p>y</p></div>
-                <div class="blackKey"><p>u</p></div>
+                <div class="blackKey" id="4f#"><p>t</p></div>
+                <div class="blackKey" id="4g#"><p>y</p></div>
+                <div class="blackKey" id="4a#"><p>u</p></div>
                 <div class="emptyKey"></div>
-                <div class="blackKey"><p>o</p></div>
-                <div class="blackKey"><p>p</p></div>
+                <div class="blackKey" id="5c#"><p>o</p></div>
+                <div class="blackKey" id="5d#"><p>p</p></div>
                 <div class="emptyKey"></div>
-                <div class="blackKey"><p></p></div>
-                <div class="blackKey"><p></p></div>
-                <div class="blackKey"><p></p></div>
+                <div class="blackKey" id="5f#"><p></p></div>
+                <div class="blackKey" id="5g#"><p></p></div>
+                <div class="blackKey" id="5a#"><p></p></div>
                 <div class="emptyKey"></div>
             </div>
         </div>

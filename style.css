@@ -171,16 +171,24 @@ h1 {
     display: flex;
 }
 
+.speaker {
+    width: 180px;
+    height: 180px;
+    background-color: #343A40;
+    border-radius: 50%;
+    margin: auto;
+}
+
 .knobWrapper {
-    width: 75px;
-    height: 75px;
+    width: 85px;
+    height: 85px;
     position: relative;
     margin: 25px;
 }
 
 .knobCircle {
-    width: 85px;
-    height: 85px;
+    width: 100%;
+    height: 100%;
     border-radius: 100%;
     background: #343a40;
     display: flex;
@@ -201,18 +209,70 @@ h1 {
     top: 0px;
     transform-origin: center 42.5px;
 }
+.knobButton:hover {
+    background: #141618;
+}
 
 .knobPercent {
     color: #E9ECEF;
     font-size: 1.25rem;
     font-weight: bold;
     text-align: center;
+    margin-top: 1rem;
 }
 
-.knobDescription {
-    margin-top: 1.25rem;
+.knobDescription, .switchDescription {
+    position: relative;
+    top: 15px;
     color: #E9ECEF;
     font-size: 1rem;
     font-weight: bold;
     text-align: center;
+}
+
+.switchWrapper {
+    width: 85px;
+    height: 85px;
+    margin: 25px;
+    margin-bottom: 0px;
+}
+
+.switch {
+    position: relative;
+    width: 85px;;
+    height: 42.5px;
+    background-color: #343A40;
+    border-radius: 21.25px;
+    box-shadow: 0px 8px #212529;
+}
+.switch:hover {
+    background-color: #2e3439;
+}
+
+.octaveSwitchesWrapper {
+    margin: 25px;
+    margin-bottom: 0px;    
+}
+
+.octaveSwitches {
+    display: flex;
+    justify-content: center;
+}
+
+.octaveSwitch {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    margin: 2.5px;
+    background-color: #343A40;
+    border-radius: 20px;
+    box-shadow: 0px 8px #212529;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #212529;
+}
+
+.octaveSwitch:hover {
+    background-color: #2e3439;
 }
